@@ -46,10 +46,6 @@ const Hero = () => {
             </a>
           </Button>
         </div>
-
-        <div className="mt-12 grid grid-cols-1 md:grid-cols-3 gap-6 animate-slide-up" style={{ animationDelay: "0.2s" }}>
-          <div className="p-6 rounded-xl bg-card border border-border hover:border-primary/50 transition-all">
-            <h3 className="text-3xl font-bold text-primary mb-2">2+</h3>
             <p className="text-muted-foreground">Years Experience</p>
           </div>
           <div className="p-6 rounded-xl bg-card border border-border hover:border-primary/50 transition-all">
