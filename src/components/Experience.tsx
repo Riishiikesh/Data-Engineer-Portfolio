@@ -18,17 +18,6 @@ const Experience = () => {
         "Optimized queries and scripts to improve data pipeline performance"
       ],
       skills: "Python, SQL, ETL, Pandas, Apache Airflow, Cloud Services (AWS/GCP/Azure), Data Warehousing, Big Data Processing"
-    },
-    {
-      company: "Freelance",
-      role: "Android Developer",
-      period: "January 2022 - May 2024",
-      location: "India",
-      description: [
-        "Developed and maintained Android applications for various clients",
-        "Implemented user-friendly interfaces and enhanced user experience",
-        "Collaborated with clients to understand requirements and deliver solutions"
-      ]
     }
   ];
 
